@@ -334,6 +334,38 @@ After this project, you'll understand:
 
 ***
 
+# 📚 Smart Book Recommender
+
+An AI-powered book recommendation system using machine learning (TF-IDF + Cosine Similarity) and real data from Open Library API (20M+ books).
+
+![App Screenshot](https://your-screenshot-url-here.png)
+
+## ✨ Features
+
+- 🤖 **Machine Learning**: TF-IDF vectorization + Cosine Similarity
+- 🌐 **Real Data**: Open Library API with 20M+ books
+- 🎨 **Beautiful Web UI**: Built with Streamlit
+- ⚡ **Instant Recommendations**: Get personalized book suggestions
+- 📥 **Download Results**: Save recommendations as CSV
+
+## 🚀 Quick Start
+
+```bash
+# Clone repository
+git clone https://github.com/YOUR_USERNAME/book-recommendation-system.git
+cd book-recommendation-system
+
+# Setup environment
+python -m venv venv
+venv\Scripts\activate  # Windows
+source venv/bin/activate  # Mac/Linux
+
+# Install dependencies
+pip install -r requirements-real.txt
+
+# Run web app
+streamlit run app.py
+
 **Happy Reading! 📖✨**
 
 ***
