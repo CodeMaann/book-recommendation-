@@ -12,7 +12,6 @@ A complete book recommendation system using **real datasets** from Goodbooks-10k
 - ⚡ **Instant Recommendations** - <1 second after first load
 - 📊 **Real Ratings** - Average ratings and review counts
 - 🎯 **Easy CLI** - Simple command-line interface
-- 💼 **Portfolio-Ready** - Production-quality code
 
 ## 🚀 Quick Start (3 Options)
 
