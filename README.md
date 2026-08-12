@@ -365,10 +365,6 @@ pip install -r requirements-real.txt
 # Run web app
 streamlit run app.py
 
-**Happy Reading! 📖✨**
-
-***
-
 *Created: December 2025 | Updated: February 2026*  
 <br>
 Auther - Code Mann 
